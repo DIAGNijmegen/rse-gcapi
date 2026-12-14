@@ -8,11 +8,11 @@ from gcapi.retries import BaseRetryStrategy
 from tests.utils import make_response, mock_adapter_responses
 
 MOCK_REQUEST = requests.Request("GET", "https://example.test").prepare()
-MOCK_RESPONSES = [
+MOCK_RESPONSES = (
     make_response(status_code=HTTPStatus.NOT_FOUND),
     make_response(status_code=HTTPStatus.NOT_FOUND),
     make_response(status_code=HTTPStatus.OK),
-]
+)
 
 
 class NoRetries(BaseRetryStrategy):

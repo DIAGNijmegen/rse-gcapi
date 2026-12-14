@@ -13,7 +13,7 @@ def create_output():
             with open(file) as f:
                 val = json.loads(f.read())
         except Exception as e:
-            warn(f"Could not load {file} as json, {e}")
+            warn(f"Could not load {file} as json, {e}")  # noqa: B028
             val = "file"
 
         res[str(file.absolute())] = val

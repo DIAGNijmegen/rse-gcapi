@@ -7,7 +7,7 @@ import pytest
 from gcapi.retries import SelectiveBackoffStrategy
 from tests.utils import make_response
 
-NO_RETRIES = [None]
+NO_RETRIES = (None,)
 
 
 @pytest.mark.parametrize(

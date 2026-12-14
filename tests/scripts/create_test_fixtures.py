@@ -47,13 +47,13 @@ from .constants import USER_TOKENS
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_USERS = [
+DEFAULT_USERS = (
     "demo",
     "demop",
     "admin",
     "readerstudy",
     "archive",
-]
+)
 
 
 @override_settings(task_eager_propagates=True, task_always_eager=True)
